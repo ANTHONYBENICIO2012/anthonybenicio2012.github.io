@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Westin Kropf - Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f6f7f8;
+    --ink:#14181d;
+    --muted:#4f5a66;
+    --faint:#6b7785;
+    --line:#e2e6ea;
+    --line-strong:#cbd3da;
+    --accent:#0b5e52;
+    --accent-ink:#ffffff;
+    --accent-soft:#e6f2ef;
+    --tag-bg:#eef1f3;
+    --tag-ink:#2f3a44;
+    --focus:#0b5e52;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#111417;
+      --bg-soft:#171b1f;
+      --ink:#eef1f3;
+      --muted:#b8c1c9;
+      --faint:#8f9aa5;
+      --line:#262c32;
+      --line-strong:#3a434c;
+      --accent:#3ec9b0;
+      --accent-ink:#0b1512;
+      --accent-soft:#17302a;
+      --tag-bg:#20262c;
+      --tag-ink:#c7d0d8;
+      --focus:#3ec9b0;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"IBM Plex Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    font-size:16.5px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--focus); outline-offset:3px; border-radius:4px}
+  .wrap{max-width:880px; margin:0 auto; padding:0 24px}
+
+  /* Header */
+  header{padding:56px 0 36px; border-bottom:1px solid var(--line)}
+  .status{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:"IBM Plex Mono", ui-monospace, monospace;
+    font-size:13px; letter-spacing:.02em; color:var(--muted);
+    border:1px solid var(--line); border-radius:999px; padding:6px 12px 6px 10px;
+    background:var(--bg-soft);
+  }
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--accent); flex:none}
+  h1{
+    font-size:52px; line-height:1.02; letter-spacing:-0.03em;
+    margin:22px 0 10px; font-weight:700;
+  }
+  .role{
+    font-size:21px; line-height:1.35; font-weight:600; margin:0; color:var(--ink);
+  }
+  .role span{color:var(--muted); font-weight:500}
+  .summary{
+    margin:20px 0 0; max-width:680px; font-size:17.5px; line-height:1.65; color:var(--muted);
+  }
+  .summary strong{color:var(--ink); font-weight:600}
+  .actions{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    min-height:44px; padding:10px 18px; border-radius:8px;
+    font-weight:600; font-size:15px; text-decoration:none; line-height:1;
+  }
+  .btn-primary{background:var(--accent); color:var(--accent-ink); border:1px solid var(--accent)}
+  .btn-primary:hover{opacity:.92; text-decoration:none}
+  .btn-ghost{background:transparent; color:var(--ink); border:1px solid var(--line-strong)}
+  .btn-ghost:hover{border-color:var(--ink); text-decoration:none}
+  .meta{
+    display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:22px;
+    font-size:14px; color:var(--faint);
+    font-family:"IBM Plex Mono", ui-monospace, monospace;
+  }
+  .meta b{color:var(--muted); font-weight:500}
+
+  /* Sections */
+  section{padding:40px 0 8px}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:8px}
+  h2{font-size:15px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; margin:0; color:var(--ink)}
+  .section-note{font-size:14px; color:var(--faint); margin:0}
+
+  /* Projects */
+  .project{padding:26px 0; border-top:1px solid var(--line)}
+  .project:first-of-type{border-top:none; padding-top:14px}
+  .project-top{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 14px}
+  .project h3{font-size:20px; line-height:1.25; margin:0; font-weight:700; letter-spacing:-0.01em}
+  .flag{
+    font-family:"IBM Plex Mono", monospace; font-size:11.5px; font-weight:500;
+    letter-spacing:.06em; text-transform:uppercase;
+    background:var(--accent-soft); color:var(--accent);
+    padding:4px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .live{
+    font-family:"IBM Plex Mono", monospace; font-size:11.5px; font-weight:500;
+    letter-spacing:.06em; text-transform:uppercase;
+    background:var(--tag-bg); color:var(--tag-ink);
+    padding:4px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .project p{margin:10px 0 0; color:var(--muted); max-width:700px}
+  .project p strong{color:var(--ink); font-weight:600}
+  .stack{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; list-style:none; padding:0}
+  .stack li{
+    font-family:"IBM Plex Mono", monospace; font-size:12.5px;
+    background:var(--tag-bg); color:var(--tag-ink);
+    padding:5px 9px; border-radius:6px; line-height:1.2;
+  }
+  .links{margin-top:12px; display:flex; flex-wrap:wrap; gap:8px 20px; font-size:14.5px; font-weight:500}
+  .links a{display:inline-flex; align-items:center; gap:6px; min-height:36px}
+  .arrow{font-family:"IBM Plex Mono", monospace; font-size:13px}
+
+  .featured{
+    background:var(--bg-soft); border:1px solid var(--line); border-radius:12px;
+    padding:26px 24px; margin-top:14px;
+  }
+  .featured .project-top h3{font-size:23px}
+  .featured p{font-size:16.5px}
+
+  /* Skills */
+  .skills-grid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; padding-top:16px}
+  .skill-group h3{font-size:15px; margin:0 0 10px; font-weight:700}
+  .skill-group ul{list-style:none; margin:0; padding:0}
+  .skill-group li{padding:7px 0; border-top:1px solid var(--line); color:var(--muted); font-size:15px}
+  .skill-group li:first-child{border-top:none; padding-top:2px}
+  .skill-group li strong{color:var(--ink); font-weight:600}
+
+  /* Background strip */
+  .facts{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:0;
+    border:1px solid var(--line); border-radius:12px; overflow:hidden; margin-top:18px;
+  }
+  .fact{padding:18px 20px; background:var(--bg-soft)}
+  .fact + .fact{border-left:1px solid var(--line)}
+  .fact dt{
+    font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:.08em;
+    text-transform:uppercase; color:var(--faint); margin:0 0 6px;
+  }
+  .fact dd{margin:0; font-weight:600; font-size:15.5px; line-height:1.45}
+  .fact dd span{display:block; font-weight:400; color:var(--muted); font-size:14px; margin-top:2px}
+
+  /* Contact */
+  .contact-box{
+    border:1px solid var(--line); border-radius:12px; padding:28px 24px; margin-top:16px;
+    display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between;
+    background:var(--bg-soft);
+  }
+  .contact-box h3{font-size:22px; margin:0 0 6px; letter-spacing:-0.01em}
+  .contact-box p{margin:0; color:var(--muted); max-width:520px}
+  footer{padding:32px 0 48px; margin-top:40px; border-top:1px solid var(--line)}
+  footer p{margin:0; font-size:13.5px; color:var(--faint); display:flex; flex-wrap:wrap; gap:6px 18px}
+  footer a{color:var(--muted)}
+
+  @media (max-width:640px){
+    body{font-size:16px}
+    header{padding:36px 0 28px}
+    h1{font-size:40px}
+    .role{font-size:19px}
+    .summary{font-size:16.5px}
+    .wrap{padding:0 18px}
+    .skills-grid{grid-template-columns:1fr; gap:20px}
+    .facts{grid-template-columns:1fr}
+    .fact + .fact{border-left:none; border-top:1px solid var(--line)}
+    .featured{padding:22px 18px}
+    .contact-box{padding:22px 18px}
+    .btn{flex:1 1 auto; justify-content:center}
+    section{padding:32px 0 4px}
+  }
+  @media print{
+    .actions{display:none}
+    body{font-size:12pt}
+    header{padding-top:24px}
+    a{color:var(--ink); text-decoration:none}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="status"><span class="dot" aria-hidden="true"></span> Open to work - Bozeman, MT and remote</div>
+    <h1>Westin Kropf</h1>
+    <p class="role">Junior Developer / AI Engineer <span>- seeking $50,000+</span></p>
+    <p class="summary">
+      Self-taught developer, currently in Grand Junction, CO and moving to Bozeman, MT.
+      I work as an estimator and IT support at Grand Valley Garage Doors, and I <strong>build the software I use on the job</strong> - an estimating calculator, a ServiceTitan bridge, and an AI front desk.
+      I am looking for a junior developer or AI engineer role where I can keep building tools that solve real problems.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:pizza122202@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="https://github.com/CryptoCode14" target="_blank" rel="noopener">GitHub - @CryptoCode14</a>
+    </div>
+    <div class="meta" aria-label="Quick facts">
+      <span><b>Location</b> Grand Junction, CO - moving to Bozeman, MT</span>
+      <span><b>Work</b> Remote or in person in Bozeman</span>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">Projects</h2>
+        <p class="section-note">Real tools, built for real work</p>
+      </div>
+
+      <article class="project featured">
+        <div class="project-top">
+          <h3>QuotePro</h3>
+          <span class="flag">Flagship - used daily at work</span>
+        </div>
+        <p>
+          A garage door estimating calculator built for <strong>Grand Valley Garage Doors</strong>.
+          It prices a job from the door, glass, install, and travel costs, with markup and profit built in, so a quote comes out ready to send.
+          I use it in my day-to-day estimating work. A browser script version pulls the numbers straight into ServiceTitan, so I do not have to retype them.
+        </p>
+        <ul class="stack" aria-label="Tech stack">
+          <li>HTML</li>
+          <li>JavaScript</li>
+          <li>ServiceTitan</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/CryptoCode14/QuotePro" target="_blank" rel="noopener">View on GitHub <span class="arrow" aria-hidden="true">-&gt;</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-top">
+          <h3>ServiceTitan Bridge and Gus, Business AI</h3>
+          <span class="live">Internal tool</span>
+        </div>
+        <p>
+          Estimating automation and an AI front desk for Grand Valley Garage Doors.
+          Gus handles voice intake, drafts an estimate, follows up, and helps with scheduling, so new jobs move from a first call to a draft quote with less manual work.
+        </p>
+        <ul class="stack" aria-label="Tech stack">
+          <li>Python</li>
+          <li>ServiceTitan API</li>
+          <li>AI voice intake</li>
+          <li>Automation</li>
+        </ul>
+        <div class="links">
+          <span style="color:var(--faint); font-size:14.5px;">Internal company tool - no public link. Happy to walk through it in an interview.</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-top">
+          <h3>Muse2Telegram - Telegram Bridge</h3>
+        </div>
+        <p>
+          A Telegram bot bridge with auto-reply for direct messages and groups, plus bot-to-bot messaging so several AI agents can pass work to each other.
+          It runs as a long-running daemon and is the messaging layer my other bots use every day.
+        </p>
+        <ul class="stack" aria-label="Tech stack">
+          <li>Python</li>
+          <li>Telegram Bot API</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/CryptoCode14" target="_blank" rel="noopener">See GitHub profile <span class="arrow" aria-hidden="true">-&gt;</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-top">
+          <h3>Personality Builder and Personal Voice Builder</h3>
+          <span class="live">Live on Agensi - $19 each</span>
+        </div>
+        <p>
+          Two companion tools sold on Agensi. <strong>Personality Builder</strong> shapes a Muse agent's personality to match a person - pick from 10 presets or build your own, set a profanity level, and keep tuning it.
+          <strong>Personal Voice Builder</strong> learns how a person writes from their own messages, then drafts texts and emails in that voice.
+          Both learn from corrections, so they get closer to the person the more they are used. Launched November 2026.
+        </p>
+        <ul class="stack" aria-label="Tech stack">
+          <li>Python - standard library only</li>
+          <li>Markdown</li>
+        </ul>
+        <div class="links">
+          <a href="https://www.agensi.io/skills/personality-builder" target="_blank" rel="noopener">Personality Builder on Agensi <span class="arrow" aria-hidden="true">-&gt;</span></a>
+          <span style="color:var(--faint); font-size:14.5px;">Personal Voice Builder is also on Agensi - search &ldquo;Personal Voice Builder&rdquo;</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-top">
+          <h3>Paper Trading Bot</h3>
+        </div>
+        <p>
+          A Python bot that trades on Alpaca's paper account only, with hard risk limits built in. No live money, no live trading.
+          It runs as a systemd service, so it starts on boot, restarts on failure, and keeps running without me watching it.
+        </p>
+        <ul class="stack" aria-label="Tech stack">
+          <li>Python</li>
+          <li>Alpaca paper API</li>
+          <li>systemd</li>
+          <li>Linux</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <section aria-labelledby="background-heading">
+      <div class="section-head">
+        <h2 id="background-heading">Background</h2>
+      </div>
+      <dl class="facts">
+        <div class="fact">
+          <dt>Current role</dt>
+          <dd>Estimator and IT support <span>Grand Valley Garage Doors, Grand Junction, CO</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Background</dt>
+          <dd>Self-taught developer <span>No CS degree - learned by building tools for real jobs.</span></dd>
+        </div>
+        <div class="fact">
+          <dt>Target</dt>
+          <dd>Junior Dev / AI Engineer <span>Bozeman, MT or remote. $50,000 or more.</span></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <div class="section-head">
+        <h2 id="skills-heading">Skills</h2>
+        <p class="section-note">Only what I have used in the projects above</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul>
+            <li><strong>Python</strong> - bots, automation, services</li>
+            <li><strong>JavaScript</strong> - calculators and browser scripts</li>
+            <li><strong>HTML</strong> - web pages and dashboards</li>
+            <li><strong>Markdown</strong> - agent skills and docs</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools and platforms</h3>
+          <ul>
+            <li>Git and GitHub</li>
+            <li>ServiceTitan and its API</li>
+            <li>Telegram Bot API</li>
+            <li>Alpaca paper API</li>
+            <li>Linux, systemd</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>What I do well</h3>
+          <ul>
+            <li>Build internal tools people use daily</li>
+            <li>Automate repeat work and data entry</li>
+            <li>Build and run AI agents and bots</li>
+            <li>Learn a new API and ship with it</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <div class="section-head">
+        <h2 id="contact-heading">Contact</h2>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h3>Let&rsquo;s talk</h3>
+          <p>I am moving to Bozeman and looking for a junior developer or AI engineer role, in person there or remote. Email is the fastest way to reach me.</p>
+        </div>
+        <div class="actions" style="margin-top:0">
+          <a class="btn btn-primary" href="mailto:pizza122202@gmail.com">pizza122202@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/CryptoCode14" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <span>Westin Kropf - Grand Junction, CO, moving to Bozeman, MT</span>
+      <a href="mailto:pizza122202@gmail.com">pizza122202@gmail.com</a>
+      <a href="https://github.com/CryptoCode14" target="_blank" rel="noopener">github.com/CryptoCode14</a>
+    </p>
+  </footer>
+
+</div>
+</body>
+</html>
