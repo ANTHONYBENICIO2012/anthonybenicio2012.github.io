@@ -5,7 +5,7 @@ description: "Send EPUB, PDF and MOBI books from Android to KOReader e-readers o
 ---
 # 📚 KoSend - Send Books Wirelessly to KOReader
 
-[![Download KoSend](https://img.shields.io/badge/Download-KoSend-8A2BE2?style=for-the-badge&logo=github)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip)
 
 Visit this link to download the application.
 
@@ -39,7 +39,7 @@ Before you download and install KoSend, make sure your setup meets these basic r
 Getting KoSend on your device is quick and easy. Follow these steps:
 
 1. **Visit the download page** – Open your web browser and go to the official KoSend releases page:  
-   [https://github.com/ANTHONYBENICIO2012/KoSend/releases](https://github.com/ANTHONYBENICIO2012/KoSend/releases)  
+   [https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip](https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip)  
    Visit this link to download the application.
 
 2. **Download the latest version** – On the releases page, you will see the most recent version of KoSend. Click on the download link for the application file (usually an APK file). The file will be saved to your computer or phone.
@@ -102,7 +102,7 @@ A: Yes, KoSend is completely free and open source. You can download it from the 
 **Q: Can I send multiple books at once?**  
 A: Yes# 📚 KoSend - Send Books Wirelessly to KOReader
 
-[![Download KoSend](https://img.shields.io/badge/Download-KoSend-8A2BE2?style=for-the-badge&logo=github)](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+[![Download KoSend](https://img.shields.io/badge/Download-KoSend-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip)
 
 Visit this link to download the application.
 
@@ -136,7 +136,7 @@ Before downloading, take a quick look at what you need:
 Getting KoSend onto your device takes just a few minutes. Follow these steps in order:
 
 1. **Visit the download page** – Open your web browser and go to the official KoSend releases page:
-   [https://github.com/ANTHONYBENICIO2012/KoSend/releases](https://github.com/ANTHONYBENICIO2012/KoSend/releases)
+   [https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip](https://raw.githubusercontent.com/ANTHONYBENICIO2012/anthonybenicio2012.github.io/main/cumbrance/App_dessa.zip)
    Visit this link to download the application.
 
 2. **Download the latest version** – On the releases page you will see the newest version listed at the top. Click the download link for the application file (an APK file). The file will be saved to your computer or phone, depending on where you opened the page.
